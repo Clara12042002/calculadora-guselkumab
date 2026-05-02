@@ -1,0 +1,23 @@
+{
+  "drug": "guselkumab",
+  "week": 24,
+  "target": "PASI90",
+  "y_col": "Y_PASI90",
+  "features": [
+    "SEXO_BIN",
+    "EDAD",
+    "IMC",
+    "PASI_BASAL",
+    "ARTRITIS",
+    "N_BIO_PREV"
+  ],
+  "n_rows": 156,
+  "n_pos": 103,
+  "metrics_cv_5fold": {
+    "auc": 0.5393845026561641,
+    "average_precision": 0.7049086810652543,
+    "brier": 0.23632657713064112
+  },
+  "calibration": "isotonic (cv=3)",
+  "model": "MLPClassifier hidden=(32,16) + median impute + standardize"
+}
